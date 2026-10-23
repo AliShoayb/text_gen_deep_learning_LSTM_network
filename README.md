@@ -16,7 +16,7 @@ By running the neural network training, a graph of Iteration against Training Lo
 
 <img width="468" height="258" alt="image" src="https://github.com/user-attachments/assets/8ba302ae-d641-46b7-9072-023c0794c7a0" />
 
-Looking at the figure above, the neural network reaches a plateau at Training Accuracy of approximately $55$ while the one in the Tutorial continues to achieve slowly increasing Training Accuracy. Another point to notice is the large degree of fluctuations in Training Loss of the trained neural network. This implies that the training dataset is possibly small, and the network is not learning new patterns at each iteration after confronting almost all the patterns in the dataset. The variations in Training Loss reach a floor where Training Loss decreases very slightly. This property is well-observed in Training Accuracy where the network almost ceases to achieve higher Accuracy.
+Looking at the figure above, the neural network reaches a plateau at Training Accuracy of approximately 55 while the one in the Tutorial continues to achieve slowly increasing Training Accuracy. Another point to notice is the large degree of fluctuations in Training Loss of the trained neural network. This implies that the training dataset is possibly small, and the network is not learning new patterns at each iteration after confronting almost all the patterns in the dataset. The variations in Training Loss reach a floor where Training Loss decreases very slightly. This property is well-observed in Training Accuracy where the network almost ceases to achieve higher Accuracy.
 
 ## Text generation analysis:
 
@@ -37,10 +37,10 @@ In addition, even though the network has limited success in producing some corre
 
 ## Conclusion
 
-To answer this question, a text generation experiment by training an artificial neural network was done. The experiment suggests that while neural networks can learn some aspects of grammatical and lexical patterns from the dataset, their ability to produce coherent, sensible narrative remains limited. As it was demonstrated from the two sample generated texts by the trained neural network, the network exhibits structural and lexical properties of English sentences; however, the generated texts lack comprehensible meaning and exhibit no characteristics of a narrative text.
+To answer the question of interest, a text generation experiment by training an artificial neural network was done. The experiment suggests that while neural networks can learn some aspects of grammatical and lexical patterns from the dataset, their ability to produce coherent, sensible narrative remains limited. As it was demonstrated from the two sample generated texts by the trained neural network, the network exhibits structural and lexical properties of English sentences; however, the generated texts lack comprehensible meaning and exhibit no characteristics of a narrative text.
 
 The neural network limitation to produce coherent, meaningful texts further highlights the challenges of training neural networks that would exhibit genuine understanding and creativity. This conduces a broader philosophical issue regarding the nature of language and creativity. As it was demonstrated previously, neural networks exhibit abilities of mimicking superficial aspects of human language through syntax and vocabulary, they still struggle to grasp the deeper semantic and contextual elements necessary for comprehension and creativity. Accordingly, this experiment raises questions about the extent to which neural networks can exhibit understanding and creativity similar to human cognition and equally so, underscores the continuous need for further research and development in this area.
 
 ## Limitations:
 
-Due to its large size and scarcity of sufficient single-CPU power, a segment of the text data was selected. This segment is the beginning of the book and introduces the main characters and the primary plotlines that the majority of the events in the book branch off.
+Due to the large size of the dataset and scarcity of sufficient single-CPU power, a relatively small segment of the text data was selected in this experiment. This segment is the beginning of the book and introduces the main characters and the primary plotlines that the majority of the events in the book branch off.
