@@ -44,3 +44,9 @@ The neural network limitation to produce coherent, meaningful texts further high
 ## Limitations:
 
 Due to the large size of the dataset and scarcity of sufficient single-CPU power, a relatively small segment of the text data was selected in this experiment. This segment is the beginning of the book and introduces the main characters and the primary plotlines that the majority of the events in the book branch off.
+
+## Database Source
+
+Saurabh Badole (2024). Game of thrones - book dataset. Retrieved 2024,.
+  https://www.kaggle.com/datasets/saurabhbadole/game-of-thrones-book-dataset/data
+
