@@ -14,7 +14,9 @@ Through this research question, the effort has been to assess whether the traine
 
 By running the neural network training, a graph of Iteration against Training Loss and a graph of Iteration against Training Accuracy are produced in the following figure.
 
-<img width="468" height="258" alt="image" src="https://github.com/user-attachments/assets/8ba302ae-d641-46b7-9072-023c0794c7a0" />
+<p align="center">
+  <img width="668" height="458" alt="image" src="https://github.com/user-attachments/assets/8ba302ae-d641-46b7-9072-023c0794c7a0" />
+</p>
 
 Looking at the figure above, the neural network reaches a plateau at Training Accuracy of approximately 55 while the one in the Tutorial continues to achieve slowly increasing Training Accuracy. Another point to notice is the large degree of fluctuations in Training Loss of the trained neural network. This implies that the training dataset is possibly small, and the network is not learning new patterns at each iteration after confronting almost all the patterns in the dataset. The variations in Training Loss reach a floor where Training Loss decreases very slightly. This property is well-observed in Training Accuracy where the network almost ceases to achieve higher Accuracy.
 
